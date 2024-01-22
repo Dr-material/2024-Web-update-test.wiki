@@ -21,6 +21,12 @@
             var csvData = `姓名,年齡,城市
                            張三,25,台北
                            李四,30,台中
+                           李四,30,台中
+                           李四,30,台中
+                           李四,30,台中
+                           李四,30,台中
+                           李四,30,台中
+                           李四,30,台中
                            王五,28,高雄`;
 
             var rows = csvData.split('\n');
@@ -28,11 +34,17 @@
 
             for (var i = 0; i < rows.length; i++) {
                 var cells = rows[i].split(',');
+                var found = false;
+
                 for (var j = 0; j < cells.length; j++) {
                     if (cells[j].toLowerCase().includes(searchKeyword)) {
-                        result.push(rows[i]);
+                        found = true;
                         break;
                     }
+                }
+
+                if (found) {
+                    result.push(rows[i]);
                 }
             }
 
@@ -41,6 +53,7 @@
     </script>
 </body>
 </html>
+
 ```
 
 >來源: chatGPT
