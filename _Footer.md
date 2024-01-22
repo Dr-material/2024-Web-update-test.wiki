@@ -1,1 +1,0 @@
-https://github.com/Dr-material/2024-Web-update-test/wiki/%5Bjavascript%5D-search
